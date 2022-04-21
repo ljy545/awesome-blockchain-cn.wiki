@@ -1,0 +1,3 @@
+I am sending you 1π! Pi is a new digital currency developed by Stanford PhDs, with over 33 million members worldwide. To claim your Pi, follow this link https://minepi.com/wuhh123 and use my username (wuhh123) as your invitation code.If 1Pi=100000$ today, how would you arrange your digital assets?？
+
+And I will not hesitate to use 20% to buy a car and a house, and then use 30 to invest, and the remaining 50% will continue to hold #PiNetwork until it is 10 times more and then make other plans. 
